@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0057ff"/><stop offset=".55" stop-color="#00a2ff"/><stop offset="1" stop-color="#00f0ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00f0ff"/><stop offset="1" stop-color="#0057ff"/></linearGradient>
+</defs>
+<rect width="120" height="120" rx="30" fill="#050b1f"/>
+<rect x="2" y="2" width="116" height="116" rx="28" fill="none" stroke="#00b4ff" stroke-opacity=".35" stroke-width="2"/>
+<!-- head + neck feathers, facing right -->
+<path d="M22 100 C20 82 24 66 34 54 C38 38 52 26 68 27 C78 28 84 33 88 40 L100 44 C103 45 103 48 101 50 C97 54 92 56 88 55 C90 59 88 63 84 64 L80 66 C84 72 82 80 74 84 L76 94 L66 88 L62 100 L54 90 L44 98 L42 86 L32 92 Z" fill="url(#g)"/>
+<!-- hooked beak -->
+<path d="M88 40 L101 44 C106 46 108 52 105 58 C104 62 101 64 99 62 C101 59 101 56 98 55 C94 56 90 55 87 53 Z" fill="#00f0ff"/>
+<!-- brow ridge -->
+<path d="M62 38 C70 34 80 36 88 42 C80 41 72 42 66 46 Z" fill="#050b1f" fill-opacity=".55"/>
+<!-- eye -->
+<circle cx="76" cy="46" r="4.2" fill="#fff"/><circle cx="77.2" cy="46.4" r="2" fill="#050b1f"/>
+<!-- feather lines -->
+<path d="M40 70c6-2 11-1 15 2M42 80c6-2 11-1 15 2M52 62c5-2 9-1 12 1" fill="none" stroke="#050b1f" stroke-opacity=".4" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
